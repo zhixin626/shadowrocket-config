@@ -864,6 +864,8 @@ rules:
 
   # Stripe
   - DOMAIN-SUFFIX,stripe.com,PROXY
+  - DOMAIN-SUFFIX,stripe.network,PROXY
+  - DOMAIN-SUFFIX,stripecdn.com,PROXY
 
   # Algolia
   - DOMAIN-SUFFIX,algolia.net,PROXY
