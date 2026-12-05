@@ -240,6 +240,7 @@ rules:
   - DOMAIN-SUFFIX,baidu.com,DIRECT
   - DOMAIN-SUFFIX,baidubcr.com,DIRECT
   - DOMAIN-SUFFIX,bdstatic.com,DIRECT
+  - DOMAIN-SUFFIX,bdimg.com,DIRECT
   - DOMAIN-SUFFIX,bdatu.com,DIRECT
   - DOMAIN-SUFFIX,yunjiasu-cdn.net,DIRECT
   - DOMAIN-SUFFIX,iqiyi.com,DIRECT
@@ -352,6 +353,9 @@ rules:
   - DOMAIN-SUFFIX,didialift.com,DIRECT
   - DOMAIN-SUFFIX,didiglobal.com,DIRECT
   - DOMAIN-SUFFIX,udache.com,DIRECT
+
+  # 顺丰速运（App 接口、地图、追踪；App 内嵌地图的百度资源 bdimg.com 在上面百度段）
+  - DOMAIN-SUFFIX,sf-express.com,DIRECT
 
   # 小米
   - DOMAIN-SUFFIX,xiaomi.com,DIRECT
