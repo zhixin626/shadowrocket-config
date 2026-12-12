@@ -298,8 +298,12 @@ rules:
   - DOMAIN-SUFFIX,b23.tv,DIRECT
   # B 站直播的第三方 CDN：录制时实际从 *.v.smtcdns.net 拉流，没写会落到兜底走代理
   - DOMAIN-SUFFIX,smtcdns.net,DIRECT
-  # B 站 PCDN 节点
+  # B 站 PCDN 节点（第三方 CDN / PCDN 视频分片）
+  # 注意：B 站的 PCDN 分片域名经常更换，下面的域名只是目前日志里见过的。
+  # 看视频缓冲卡顿时，到日志里找走了兜底代理的 B 站分片域名，按实际情况补充或更新。
+  # 小火箭那边另有 URL-REGEX ^http://[^/]+/upgcxcode/ 兜底，Clash 不支持 URL-REGEX，只能靠域名。
   - DOMAIN-SUFFIX,szbdyd.com,DIRECT
+  - DOMAIN-SUFFIX,yirujs.com,DIRECT
 
   # 优酷
   - DOMAIN-SUFFIX,youku.com,DIRECT
